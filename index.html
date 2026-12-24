@@ -102,6 +102,11 @@
   .grid .link[hidden]{display:none}
   footer{text-align:center;margin-top:34px;font-size:12px;color:rgba(243,233,211,.6);line-height:1.6}
   footer a{color:var(--bright);text-decoration:none}
+
+  .link.app-destaque{background:linear-gradient(135deg,#0b2a5b,#123f8f);color:#fff;border-left:6px solid #f5b301;padding:16px;margin-top:2px}
+  .link.app-destaque .txt small{color:rgba(255,255,255,.88)}
+  .link.app-destaque .arrow{fill:#fff;opacity:.9}
+  .app-icone{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.14);font-size:28px}
 </style>
 </head>
 <body>
@@ -121,6 +126,16 @@
     <span class="pill">✔ Perfil oficial</span>
   </header>
 
+
+
+  <div class="section-title">Nosso app</div>
+
+  <a class="link app-destaque" href="https://vainozapapp.com.br" target="_blank" rel="noopener">
+    <span class="badge">7 DIAS GRÁTIS</span>
+    <span class="app-icone" aria-hidden="true">💰</span>
+    <span class="txt"><b>Meu Controle Financeiro</b><small>Veja para onde foi seu salário · teste grátis por 7 dias</small></span>
+    <svg class="arrow"><use href="#chev"/></svg>
+  </a>
 
   <div class="section-title">Ofertas &amp; vitrines</div>
 
